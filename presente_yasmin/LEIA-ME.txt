@@ -1,0 +1,19 @@
+PRESENTE DIGITAL PARA YASMIN
+
+COMO PERSONALIZAR
+1. Abra a pasta assets.
+2. Coloque suas duas fotografias nela e renomeie para:
+   - foto1.jpg
+   - foto2.jpg
+3. Coloque nela o arquivo de áudio que você tem autorização para usar e renomeie para:
+   - viena.mp3
+4. Abra index.html no navegador para testar.
+
+PUBLICAR NA INTERNET
+Envie index.html e a pasta assets inteira para um serviço de hospedagem estática, como Vercel, Netlify ou GitHub Pages. Mantenha os nomes e a estrutura dos arquivos.
+
+OBSERVAÇÕES
+- A música começa depois do toque em SIM, pois celulares normalmente bloqueiam áudio automático.
+- O site não envia as fotos nem coleta dados; as imagens são carregadas localmente pelo navegador a partir da pasta assets.
+- A cartinha pode ser editada diretamente no index.html. Procure por <article class="letter">.
+- Para que o áudio funcione em uma publicação, confirme que você tem autorização/licença para usar o arquivo musical.
